@@ -1,4 +1,4 @@
-# robots.txt — Sri Guru Thippeswami Engineering Works
+# robots.txt — Sri Guru Thippeswamy Engineering Works
 #
 # IMPORTANT, read before editing:
 # This file is served at
