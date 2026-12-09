@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Kept only so the URL you may already have submitted in Search Console
+  (/sitemaps.xml with an "s") keeps returning valid XML.
+  sitemap.xml is the canonical one — submit that going forward.
+-->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-    <url>
-        <loc>https://ganeshguru338-lgtm.github.io/sri-guru-engineering-works/</loc>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
+  <url>
+    <loc>https://ganeshguru338-lgtm.github.io/sri-guru-engineering-works/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
 
 </urlset>

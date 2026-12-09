@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap for Sri Guru Thippeswami Engineering Works
+  Live at: https://ganeshguru338-lgtm.github.io/sri-guru-engineering-works/sitemap.xml
+
+  NOTE: product pages (/products/:id) come from Supabase at runtime, so they
+  cannot be listed statically here. Google will discover them by following the
+  links on the homepage once indexing works. Do not invent <url> entries for
+  IDs that may not exist — dead URLs in a sitemap hurt trust.
+-->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-    <url>
-        <loc>https://ganeshguru338-lgtm.github.io/sri-guru-engineering-works/</loc>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
+  <url>
+    <loc>https://ganeshguru338-lgtm.github.io/sri-guru-engineering-works/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
 
 </urlset>

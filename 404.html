@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Redirecting… | Sri Guru Thippeswami Engineering Works</title>
+
+    <!-- ================================================================
+         GitHub Pages SPA fallback.
+
+         GitHub Pages has no server routing. A direct request for
+         /sri-guru-engineering-works/products/12 returns THIS file (404).
+         Without it, every product link someone shares is a hard 404 and
+         Google refuses to index those pages.
+
+         What it does: stash the requested path, then send the browser to
+         the app root. The inline script in index.html reads the stash back
+         before React mounts, so the URL is restored and the right route
+         renders.
+
+         BASE must match "base" in vite.config.js and "basename" in App.jsx.
+         ================================================================ -->
+    <script>
+      (function () {
+        var BASE = "/sri-guru-engineering-works/";
+        try {
+          sessionStorage.setItem(
+            "spa-redirect",
+            location.pathname + location.search + location.hash
+          );
+        } catch (e) {
+          /* storage blocked — fall through to a plain redirect */
+        }
+        location.replace(location.origin + BASE);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>
+      Redirecting to
+      <a href="/sri-guru-engineering-works/">Sri Guru Thippeswami Engineering Works</a>…
+    </p>
+  </body>
+</html>

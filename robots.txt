@@ -1,0 +1,24 @@
+# robots.txt — Sri Guru Thippeswami Engineering Works
+#
+# IMPORTANT, read before editing:
+# This file is served at
+#   https://ganeshguru338-lgtm.github.io/sri-guru-engineering-works/robots.txt
+# Crawlers only ever read robots.txt at the HOST ROOT:
+#   https://ganeshguru338-lgtm.github.io/robots.txt
+# That root belongs to a different GitHub repo (or does not exist), so this
+# file is advisory only and cannot actually block anything here.
+# It is kept so the rule is versioned in the repo and becomes live if a
+# custom domain is added later.
+#
+# The host root currently returns 404, which Google treats as "allow all".
+# Nothing is blocked today. Do NOT add "Disallow: /" anywhere.
+
+User-agent: *
+Allow: /
+
+# Admin screens should never be indexed (belt and braces; they are also
+# protected by login and carry a noindex tag from the app).
+Disallow: /sri-guru-engineering-works/admin-login
+Disallow: /sri-guru-engineering-works/admin/
+
+Sitemap: https://ganeshguru338-lgtm.github.io/sri-guru-engineering-works/sitemap.xml
